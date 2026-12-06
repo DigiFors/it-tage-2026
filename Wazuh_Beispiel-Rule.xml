@@ -1,0 +1,20 @@
+<group name="workshop_sensor,">
+
+  <rule id="100500" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="app">^workshop-sensor$</field>
+    <description>Workshop-Sensor: $(message)</description>
+  </rule>
+
+  <rule id="100501" level="14">
+    <if_sid>100500</if_sid>
+    <field name="severity">^critical$</field>
+    <field name="category">^ransomware$</field>
+    <description>Workshop-Sensor: Ransomware-Verdacht auf $(host) – $(files_affected) Dateien, Prozess $(process)</description>
+    <mitre>
+      <id>T1486</id>
+    </mitre>
+    <group>ransomware,</group>
+  </rule>
+
+</group>
