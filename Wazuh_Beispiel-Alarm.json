@@ -1,1 +1,1 @@
-{"app":"workshop-sensor","event_type":"alert","severity":"critical","category":"ransomware","srcip":"198.51.100.23","srcuser":"deploy","host":"web01","process":"/tmp/.x/encryptor","files_affected":1342,"message":"Massenhafte Dateiverschlüsselung erkannt"}
+{"app":"workshop-sensor","event_type":"alert","severity":"critical","category":"ransomware","srcip":"198.51.100.23","srcuser":"deploy","sensor_host":"web01","process_path":"/tmp/.x/encryptor","files_affected":1342,"message":"Massenhafte Dateiverschlüsselung erkannt"}
